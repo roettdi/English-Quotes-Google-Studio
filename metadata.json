@@ -1,0 +1,5 @@
+{
+  "name": "English Quotes ",
+  "description": "Eine Web-Anwendung, die englische Zitate mit deutscher Übersetzung anzeigt, soziale Teilungsfunktionen und ein dynamisches Ranking-System basierend auf der Nutzerinteraktion bietet.",
+  "requestFramePermissions": []
+}
